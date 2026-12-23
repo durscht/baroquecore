@@ -39,6 +39,11 @@ Press Escape to quit.
 
 There are no automated tests, linter or export presets yet.
 
+## Working together
+
+Two developers work on this project, each with their own AI agent. The rules for
+branches, reviews, handovers and decisions are in [AGENTS.md](AGENTS.md).
+
 ## Project structure
 
 ```
@@ -48,6 +53,7 @@ There are no automated tests, linter or export presets yet.
 ├── scenes/        # Godot scenes
 ├── scripts/       # GDScript files
 ├── songs/audio/   # Local song files, ignored by Git
+├── AGENTS.md      # Rules for agents and humans
 ├── CHANGELOG.md
 ├── project.godot
 └── README.md
