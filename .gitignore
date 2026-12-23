@@ -1,0 +1,13 @@
+# Godot
+.godot/
+/build/
+
+# Songs are copyrighted: everyone keeps their own local copies
+/songs/audio/*
+!/songs/audio/README.md
+
+# Local files
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
